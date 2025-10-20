@@ -1,0 +1,18 @@
+El algoritmo KMP (Knuth-Morris-Pratt) es uno de los algoritmos más eficientes
+para búsqueda de patrones en cadenas de texto. Este algoritmo fue desarrollado
+por Donald Knuth, Vaughan Pratt y James H. Morris en 1977.
+
+Java es un lenguaje de programación ampliamente utilizado. El algoritmo KMP
+puede implementarse fácilmente en Java. La ventaja del algoritmo KMP sobre
+otros algoritmos de búsqueda es su complejidad temporal O(n+m).
+
+El algoritmo KMP utiliza una tabla de prefijos llamada LPS (Longest Proper
+Prefix which is also Suffix) para evitar comparaciones redundantes. Esta
+técnica hace que el algoritmo sea muy eficiente.
+
+En java, podemos usar el algoritmo KMP para encontrar todas las ocurrencias
+de un patrón en un texto. El KMP es case sensitive por defecto, lo que
+significa que "Java" y "java" se consideran diferentes.
+
+Este archivo de ejemplo contiene múltiples líneas para probar el algoritmo.
+La implementación del algoritmo KMP en Java es directa y elegante.
